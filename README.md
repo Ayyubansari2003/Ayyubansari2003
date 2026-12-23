@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Ayyub%20Ansari&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Builder%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20Gamer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Ayyub%20Ansari&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Builder%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20Gamer&descAlignY=56&descSize=20" width="100%" />
 
 <a href="https://github.com/Ayyubansari2003">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+AI+assistants+%F0%9F%A4%96;Crafting+web+experiences+%F0%9F%8C%90;BGMI+player+by+night+%F0%9F%8E%AE;Code.+Create.+Conquer.+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
@@ -10,25 +10,35 @@
 
 <img src="https://komarev.com/ghpvc/?username=Ayyubansari2003&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Ayyubansari2003?label=Followers&style=flat&color=7c3aed" alt="Followers" />
-<img src="https://img.shields.io/badge/Status-Leveling%20Up-7c3aed?style=flat&logo=github" alt="Status" />
 
 </div>
 
----
+# Hi There! 👨‍💻
 
-## 🌙 About Me
+I'm **Ayyub**, a developer from Chennai, India, building AI-powered tools and web experiences.
 
-> *"In a world full of NPCs, be the main character."*
-
-- 🤖 Building **AI assistants & chatbots** — Knowledge AI Assistant, Basic AI ChatBot, CrewAI research agents
-- 🌐 Crafting **web experiences** with React, Angular & TypeScript
+- 🤖 Currently building **AI assistants & chatbots** with Python and CrewAI
+- 🌐 Crafting **web apps** with React, Angular & TypeScript
 - 🎮 **BGMI** player — strategy, reflexes, and clean headshots
 - ⚡ Fun fact: I debug code by day and drop in Erangel by night
 - 📍 Chennai, India
 
----
+> *"In a world full of NPCs, be the main character."* 🌙
 
-## 🛠️ Tech Arsenal
+# 📚 Projects
+
+| Repository | Description | Tech |
+| --- | --- | --- |
+| [Knowledge AI Assistant](https://github.com/Ayyubansari2003/Knowledge_AI_Assistant) | AI assistant that answers from knowledge | Python |
+| [Basic AI ChatBot](https://github.com/Ayyubansari2003/Basic_AI_ChatBot) | Conversational AI chatbot | Python |
+| [Crew AI Business Research](https://github.com/Ayyubansari2003/Crew_AI_Business_Research) | Multi-agent business research with CrewAI | CrewAI |
+| [React Portfolio](https://github.com/Ayyubansari2003/my-React-portfolio) | Personal portfolio website | React |
+| [Angular TaskManager](https://github.com/Ayyubansari2003/Angular-TaskManager) | Task management app | Angular · TypeScript |
+| [Netflix Clone](https://github.com/Ayyubansari2003/Netflix-clone) | Netflix UI clone | HTML · CSS |
+| [Jarvis AI](https://github.com/Ayyubansari2003/Jarvis-AI-main) | Voice assistant experiment | JavaScript |
+| [Snake Game](https://github.com/Ayyubansari2003/snake-game) | Classic snake game in the browser | JavaScript |
+
+# 🛠 Technologies I Use
 
 <div align="center">
 
@@ -43,33 +53,11 @@
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
----
-
-## ⚔️ Featured Quests
-
-<div align="center">
-
-<a href="https://github.com/Ayyubansari2003/Knowledge_AI_Assistant">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayyubansari2003&repo=Knowledge_AI_Assistant&theme=tokyonight&hide_border=true" alt="Knowledge AI Assistant" />
-</a>
-<a href="https://github.com/Ayyubansari2003/Basic_AI_ChatBot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayyubansari2003&repo=Basic_AI_ChatBot&theme=tokyonight&hide_border=true" alt="Basic AI ChatBot" />
-</a>
-<a href="https://github.com/Ayyubansari2003/Crew_AI_Business_Research">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayyubansari2003&repo=Crew_AI_Business_Research&theme=tokyonight&hide_border=true" alt="CrewAI Business Research" />
-</a>
-<a href="https://github.com/Ayyubansari2003/my-React-portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayyubansari2003&repo=my-React-portfolio&theme=tokyonight&hide_border=true" alt="React Portfolio" />
-</a>
-
-</div>
-
----
-
-## 📊 Player Stats
+# 📊 GitHub Stats
 
 <div align="center">
 
@@ -82,9 +70,7 @@
 
 </div>
 
----
-
-## 🌐 Connect With Me
+# 🌐 Socials
 
 <div align="center">
 
